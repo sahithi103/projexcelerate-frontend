@@ -1,0 +1,12 @@
+# Backend Python venv
+env/
+
+# Frontend node modules
+frontend/node_modules/
+
+# Cache and logs
+__pycache__/
+*.log
+
+# VS Code configs
+.vscode/

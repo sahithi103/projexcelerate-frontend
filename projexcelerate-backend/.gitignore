@@ -1,0 +1,20 @@
+# Database files
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Backup directory
+database_backups/
+
+# Virtual environment
+venv/
+env/
+__pycache__/
+
+# Model files (optional - can be large)
+models/*.pkl
+
+
+# Environment variables
+.env
